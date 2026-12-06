@@ -1,0 +1,9 @@
+proyecto_piel/
+├── README.md              (Este manual)
+├── requirements.txt       (Dependencias de Python)
+├── servidor.py            (Código principal backend)
+├── db.sqlite              (Base de datos local, generada automáticamente)
+├── static/
+│   └── uploads/           (Carpeta para las fotos analizadas)
+└── templates/
+    └── index.html         (Interfaz gráfica web y scripts JS)

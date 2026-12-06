@@ -1,0 +1,3 @@
+
+*** 
+Puedes copiar todo el bloque de arriba, guardarlo en un archivo `MANUAL.md` y subirlo a tu repositorio. Si lo abres en GitHub o en un editor de Markdown, se verá con un formato muy profesional.
